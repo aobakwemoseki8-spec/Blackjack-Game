@@ -1,0 +1,31 @@
+h1{
+    color: goldenrod;
+}
+.card{
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    background: radial-gradient(lightgreen, green);
+    text-shadow: 0 0 1px black;
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+#message-el{
+    font-style: italic;
+}
+
+button{
+    margin-bottom: 5px;
+    border-radius: 2px;
+    color: #016f32;
+    width: 150px;
+    background: goldenrod;
+    font-weight: bolder;
+    border: none;
+}
